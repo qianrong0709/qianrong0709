@@ -29,4 +29,3 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/qianrong0709?affiliations=OWNER&style=flat-square&logo=github&label=Stars&color=36BCF7)](https://github.com/qianrong0709?tab=repositories)
 
-![Rong's GitHub stats](https://github-readme-stats.vercel.app/api?username=qianrong0709&show_icons=true&theme=tokyonight&hide_border=true)
