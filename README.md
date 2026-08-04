@@ -8,7 +8,7 @@
 - 👨‍💻 I'm a PhD Student at Hong Kong Baptist University.
 
 
-- 🔭 I’m currently working on applications of deep learning for moculelar generation and optimization.  
+- 🔭 I’m currently working on applications of deep learning for molecular generation and optimization.  
   
 
 - 🌱 I’m currently learning deep generative models.  
