@@ -10,29 +10,17 @@
 
 - 🔭 I’m currently working on applications of deep learning for molecular generation and optimization.  
   
-
 - 🌱 I’m currently learning deep generative models.  
   
-
 - ❓ Ask me about Deep Learning and Drug Design.  
   
-
 - 📧 How to reach me: qianrong0709@gmail.com / 24483877@life.hkbu.edu.hk
   
-
 - 💼 Currently working in Hong Kong🇭🇰 and ChangSha 🇨🇳.  
   
 
 
-### My Github  
+### My GitHub
 
-![qianrong0709's GitHub stats](https://github-readme-stats.vercel.app/api?username=qianrong0709&show_icons=true&theme=tokyonight)
-
-![Visitor Count](https://profile-counter.glitch.me/qianrong0709/count.svg)
-
-
-
-
-
-
-
+[![GitHub followers](https://img.shields.io/github/followers/qianrong0709?style=flat-square&logo=github&label=Followers&color=36BCF7)](https://github.com/qianrong0709?tab=followers)
+[![GitHub stars](https://img.shields.io/github/stars/qianrong0709?affiliations=OWNER&style=flat-square&logo=github&label=Stars&color=36BCF7)](https://github.com/qianrong0709?tab=repositories)
