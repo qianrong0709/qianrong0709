@@ -1,31 +1,28 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=Hi%2C+I+am+Rong+Qian)](https://git.io/typing-svg)
-<!-- https://readme-typing-svg.herokuapp.com/demo/ -->
+![Rong Qian — AI for Drug Discovery](assets/rong-qian.jpg)
 
-### I'm Rong
+I'm **Rong Qian**, a PhD student at **Hong Kong Baptist University**. I study how generative models can use the shape, chemistry and flexibility of protein binding pockets to design small molecules.
 
-- 👨‍💻 I'm a PhD student at **Hong Kong Baptist University**.
+[Academic website](https://qianrong0709.github.io/) · [Email](mailto:24483877@life.hkbu.edu.hk)
 
-- 🔭 I’m currently working on **AI-assisted drug design**, with a focus on molecular generation and optimization.
+## Research
 
-- 🧬 My research interests include:
-  - Pocket-conditioned 3D molecular generation
-  - Protein–ligand interaction modeling
-  - Electron-density-guided molecular design
-  - Geometric and equivariant deep learning
-  - Flexible protein-pocket modeling
+**[PocketGPT](https://github.com/qianrong0709/PocketGPT)** · *The Innovation Drug Discovery*, 2026
 
-- 🌱 I’m currently exploring deep generative models, including diffusion models, flow-based models, and molecular language models.
+How can we specify which interactions a molecule should make with a protein? PocketGPT generates molecular SMILES from pocket structures, interaction fingerprints, molecular properties and fragments. We applied it to the prospective discovery of PARP1 inhibitors.
 
-- ❓ Ask me about **Deep Learning, Molecular Generation, and Drug Design**.
+[Read the paper](https://doi.org/10.59717/j.xinn-drugdisc.2026.100028) · [Project page](https://qianrong0709.github.io/PocketGPT_Page/) · [Code](https://github.com/qianrong0709/PocketGPT)
 
-- 📧 How to reach me:  
-  [qianrong0709@gmail.com](mailto:qianrong0709@gmail.com) / [24483877@life.hkbu.edu.hk](mailto:24483877@life.hkbu.edu.hk)
+**[PocketLens](https://github.com/qianrong0709/PocketLens)** · Interactive atlas
 
-- 💼 Currently based in Hong Kong 🇭🇰 and Changsha 🇨🇳.
+Compare 3D molecular generation methods by the information they need at inference time, how they represent a pocket and whether they account for protein flexibility. Explore experimental CDK2 structures side by side.
 
-### My GitHub
+## Tools for reading and exploring research
 
-[![GitHub followers](https://img.shields.io/github/followers/qianrong0709?style=flat-square&logo=github&label=Followers&color=36BCF7)](https://github.com/qianrong0709?tab=followers)
+I write **Bits & Bases**, a Chinese-language publication with over 200 articles on AI and drug discovery. These tools help me track new papers and connect ideas across fields.
 
-[![GitHub stars](https://img.shields.io/github/stars/qianrong0709?affiliations=OWNER&style=flat-square&logo=github&label=Stars&color=36BCF7)](https://github.com/qianrong0709?tab=repositories)
-
+| Project | What you can do |
+| --- | --- |
+| [AI Atlas](https://qianrong0709.github.io/ai-atlas-web/) | Explore connections between AI concepts and their scientific applications. |
+| [AIDD Paper Digest](https://github.com/qianrong0709/notion-arxiv-digest) | Filter journal articles and preprints and send daily reading lists to Notion. |
+| [Chemical Space Radar](https://qianrong0709.github.io/awesome-chemical-space-exploration/) | Browse research on how to explore chemical space. |
+| [Peptide Design Radar](https://qianrong0709.github.io/awesome-peptide-design/) | Find papers on peptide sequence, structure and function. |
