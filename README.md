@@ -2,7 +2,7 @@
 
 I'm a PhD student at **Hong Kong Baptist University**. I study how generative models can use the shape, chemistry and flexibility of protein binding pockets to design small molecules.
 
-[Academic website](https://qianrong0709.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=kTo-lXEAAAAJ) · [Email](mailto:24483877@life.hkbu.edu.hk)
+[![Academic website](https://img.shields.io/badge/Academic%20website-176b79?style=flat-square)](https://qianrong0709.github.io/) [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-3165a2?style=flat-square)](https://scholar.google.com/citations?user=kTo-lXEAAAAJ) [![Email](https://img.shields.io/badge/Email-415573?style=flat-square)](mailto:24483877@life.hkbu.edu.hk)
 
 ## Selected research
 
@@ -31,18 +31,12 @@ What does a model know about the binding site, and can the protein adapt during 
 
 ## Bits & Bases
 
-I write about AI and drug discovery in Chinese. Here are five questions from **200+ articles**.
-
-| Issue | Selected reading |
-| --- | --- |
-| #206 · PepMimic | 如何把蛋白质结合界面的关键接触迁移到短肽上？ |
-| #204 · Antimicrobial peptides | 设计抗菌肽时，如何同时考虑活性和选择性？ |
-| #203 · FlexBench | 计算评分能在多大程度上预测实验结果？ |
-| #202 · FLDR-MD | 如何从片段设计走到 HPK1 实验验证？ |
-| #201 · 3D molecular generation | 口袋的表示方式如何影响分子生成？ |
+I write **Bits & Bases**, a Chinese-language WeChat publication with 200+ articles on AI for drug discovery, molecular modeling and computational biology. I explore how models work, what their benchmarks measure and which predictions have been tested experimentally.
 
 **Tools I use**　Python · PyTorch · RDKit · Git · Slurm
 
 ## GitHub activity
 
-![Public contribution calendar with six active days animating into a ring](assets/activity.svg)
+[![Followers](https://img.shields.io/github/followers/qianrong0709?style=flat-square&label=Followers&color=147c80)](https://github.com/qianrong0709?tab=followers) [![Stars across owned repositories](https://img.shields.io/github/stars/qianrong0709?affiliations=OWNER&style=flat-square&label=Repository%20stars&color=3165a2)](https://github.com/qianrong0709?tab=repositories)
+
+![Weekly snapshot of my public contribution calendar and active days](assets/activity.svg)

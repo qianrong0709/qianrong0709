@@ -19,7 +19,7 @@ cal.feed(Path(sys.argv[1]).read_text() if len(sys.argv)>1 else urlopen('https://
 days=sorted(cal.days.items())
 if not 350<=len(days)<=373 or not any(v for _,v in days):
     raise ValueError('Calendar unavailable')
-s=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 168"><title>Public calendar through '+str(days[-1][0])+'</title>',
+s=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 246"><title>Public calendar through '+str(days[-1][0])+'</title>',
 '<style>text{font:14px sans-serif;fill:#51677d}.zero{fill:#eaf0f4}@media(prefers-color-scheme:dark){text{fill:#acc3d7}.zero{fill:#243345}}@media(prefers-reduced-motion:reduce){.traveler{display:none}.ring{opacity:1!important}}</style>']
 active=[]
 for d,v in days:
@@ -30,7 +30,23 @@ for d,v in days:
     css=' class="zero"' if not v else ''
     s.append(f'<rect x="{x}" y="{y}" width="10" height="10" rx="2" fill="{color}"{css}/>')
     if v:active.append((x+5,y+5))
-s.append(f'<text x="12" y="151">{days[0][0]:%d %b %Y} – {days[-1][0]:%d %b %Y} · {len(active)} active days</text>')
+s.append(f'<text x="12" y="151">{days[0][0]:%d %b %Y} – {days[-1][0]:%d %b %Y} · Public calendar</text>')
+weeks = {d.isocalendar()[:2] for d, level in days if level}
+longest = run = 0
+for d, level in days:
+    run = run + 1 if level else 0
+    longest = max(run, longest)
+cards = [
+    ("Active days", len(active)),
+    ("Active ISO weeks", len(weeks)),
+    ("Longest streak (days)", longest),
+    ("Active days in last 30", sum(level > 0 for _, level in days[-30:])),
+]
+for index, (label, value) in enumerate(cards):
+    x = 12 + index * 217
+    s.append(f'<rect x="{x}" y="168" width="201" height="66" rx="8" fill="#169f91" fill-opacity=".08"/>'
+             f'<text x="{x+14}" y="191">{label}</text>'
+             f'<text x="{x+14}" y="220" style="font:bold 24px sans-serif;fill:#14998e">{value}</text>')
 points=[(770+44*math.cos(i*math.pi/3),75+44*math.sin(i*math.pi/3)) for i in range(6)]
 for i,(x,y) in enumerate(points):
     a,b=points[(i+1)%6]
