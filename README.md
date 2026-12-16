@@ -31,9 +31,26 @@ What does a model know about the binding site, and can the protein adapt during 
 
 ## Bits & Bases
 
-I write **Bits & Bases**, a Chinese-language WeChat publication with 200+ articles on AI for drug discovery, molecular modeling and computational biology. I explore how models work, what their benchmarks measure and which predictions have been tested experimentally.
+<a href="https://weixin.qq.com/r/mp/oxwtNRHEBkx5rVVW90mx"><img align="right" width="124" src="assets/bits-and-bases.webp" alt="Bits &amp; Bases — open in WeChat"></a>
 
-**Tools I use**　Python · PyTorch · RDKit · Git · Slurm
+I write **Bits & Bases**, a Chinese-language WeChat publication with **200+ articles** on AI for drug discovery, molecular modeling and computational biology.
+
+In each paper review, I ask how the model works, what the benchmarks actually measure and which predictions have been tested in the lab.
+
+[Open in WeChat](https://weixin.qq.com/r/mp/oxwtNRHEBkx5rVVW90mx) · [View QR code](assets/wechat-qr.webp) · 微信公众号 **Bits & Bases**
+
+<br clear="right">
+
+## Tools I use
+
+| Workflow | Tools |
+| --- | --- |
+| Deep learning & molecular graphs | Python · PyTorch · PyTorch Lightning · PyTorch Geometric |
+| Cheminformatics & docking | RDKit · AutoDock Vina · Meeko |
+| Pose quality & interactions | PoseBusters · PoseCheck · ProLIF |
+| Data analysis & visualization | NumPy · pandas · Matplotlib · 3Dmol.js |
+| Research computing & automation | Linux · Slurm · Conda · Git · GitHub Actions |
+| Interactive research websites | TypeScript · React · Vite |
 
 ## GitHub activity
 
