@@ -1,9 +1,12 @@
 """Render a public GitHub calendar. No credentials, external packages or scripts in the SVG."""
+import json
+import math
+import re
+import sys
+from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
-from datetime import date
 from urllib.request import urlopen
-import math,sys
 
 class Calendar(HTMLParser):
     def __init__(self):
@@ -14,8 +17,22 @@ class Calendar(HTMLParser):
         if tag=='td' and 'data-date' in d and 'data-level' in d:
             self.days[date.fromisoformat(d['data-date'])]=int(d['data-level'])
 
-cal=Calendar()
-cal.feed(Path(sys.argv[1]).read_text() if len(sys.argv)>1 else urlopen('https://github.com/users/qianrong0709/contributions',timeout=30).read().decode())
+def fetch(url):
+    with urlopen(url, timeout=30) as response:
+        return response.read().decode()
+
+if len(sys.argv) > 3:
+    raise SystemExit("Usage: python3 activity.py [calendar.html [profile.json]]")
+page = (Path(sys.argv[1]).read_text() if len(sys.argv) >= 2
+        else fetch("https://github.com/users/qianrong0709/contributions"))
+profile = json.loads(Path(sys.argv[2]).read_text() if len(sys.argv) == 3
+                     else fetch("https://api.github.com/users/qianrong0709"))
+count = re.search(r'([0-9,]+)\s+contributions?\s+in the last year', page)
+if not count or profile.get("login") != "qianrong0709" or type(profile.get("public_repos")) is not int:
+    raise ValueError("Public activity data incomplete")
+total = int(count.group(1).replace(",", ""))
+cal = Calendar()
+cal.feed(page)
 days=sorted(cal.days.items())
 if not 350<=len(days)<=373 or not any(v for _,v in days):
     raise ValueError('Calendar unavailable')
@@ -31,16 +48,16 @@ for d,v in days:
     s.append(f'<rect x="{x}" y="{y}" width="10" height="10" rx="2" fill="{color}"{css}/>')
     if v:active.append((x+5,y+5))
 s.append(f'<text x="12" y="151">{days[0][0]:%d %b %Y} – {days[-1][0]:%d %b %Y} · Public calendar</text>')
-weeks = {d.isocalendar()[:2] for d, level in days if level}
+
 longest = run = 0
 for d, level in days:
     run = run + 1 if level else 0
     longest = max(run, longest)
 cards = [
+    ("Yearly contributions", total),
     ("Active days", len(active)),
-    ("Active ISO weeks", len(weeks)),
     ("Longest streak (days)", longest),
-    ("Active days in last 30", sum(level > 0 for _, level in days[-30:])),
+    ("Public repositories", profile["public_repos"]),
 ]
 for index, (label, value) in enumerate(cards):
     x = 12 + index * 217
