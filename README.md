@@ -2,7 +2,7 @@
 
 I'm a PhD student at **Hong Kong Baptist University**. I build generative models for structure-based drug design and study how they account for flexible protein pockets.
 
-[![Academic website](https://img.shields.io/badge/Academic%20website-176b79?style=flat-square)](https://qianrong0709.github.io/) [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-3165a2?style=flat-square)](https://scholar.google.com/citations?user=kTo-lXEAAAAJ) [![Email](https://img.shields.io/badge/Email-415573?style=flat-square)](mailto:24483877@life.hkbu.edu.hk)
+[![Academic website](https://img.shields.io/badge/Academic%20website-176b79?style=flat-square)](https://qianrong0709.github.io/) [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-3165a2?style=flat-square)](https://scholar.google.com/citations?user=q2r2jrsAAAAJ) [![Email](https://img.shields.io/badge/Email-415573?style=flat-square)](mailto:24483877@life.hkbu.edu.hk)
 
 ## Featured projects
 
