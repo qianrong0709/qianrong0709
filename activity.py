@@ -47,7 +47,7 @@ for d,v in days:
     css=' class="zero"' if not v else ''
     s.append(f'<rect x="{x}" y="{y}" width="10" height="10" rx="2" fill="{color}"{css}/>')
     if v:active.append((x+5,y+5))
-s.append(f'<text x="12" y="151">{days[0][0]:%d %b %Y} – {days[-1][0]:%d %b %Y} · Public calendar</text>')
+s.append(f'<text x="12" y="151">Public calendar data through {days[-1][0]:%d %b %Y}</text>')
 
 longest = run = 0
 for d, level in days:
