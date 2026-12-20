@@ -73,4 +73,6 @@ I write **Bits & Bases**, a Chinese-language WeChat publication with **200+ arti
 
 [![Followers](https://img.shields.io/github/followers/qianrong0709?style=flat-square&label=Followers&color=147c80)](https://github.com/qianrong0709?tab=followers) [![Stars across owned repositories](https://img.shields.io/github/stars/qianrong0709?affiliations=OWNER&style=flat-square&label=Repository%20stars&color=3165a2)](https://github.com/qianrong0709?tab=repositories)
 
-![Weekly snapshot of contributions, active days, longest streak and public repositories](assets/activity.svg)
+![Daily snapshot of contributions, active days, longest streak and public repositories](assets/activity.svg)
+
+<sub>Updated daily from GitHub’s public calendar. The card shows the latest date included.</sub>
