@@ -1,8 +1,18 @@
 name: Refresh public activity illustration
 on:
   schedule:
-    - cron: '23 2 * * *'
+    - cron: '17 1,7,13,19 * * *'
+      timezone: 'Asia/Shanghai'
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - activity.py
+      - .github/workflows/activity.yml
   workflow_dispatch:
+concurrency:
+  group: profile-activity-${{ github.ref }}
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
@@ -11,6 +21,8 @@ jobs:
     timeout-minutes: 3
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
       - run: python3 activity.py
       - name: Update only the calendar
         run: |
